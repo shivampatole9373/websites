@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<!-- saved from url=(0083)file:///C:/Users/shivam%20patole/OneDrive/Desktop/protfolio/index.html#certificates -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivam Patole - Portfolio</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #0d1321;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+    /* Navbar */
+    .navbar {
+      background-color: #0b0f19;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 10%;
+      position: sticky;
+      top:0;
+      z-index:1000;
+    }
+    .logo {font-size:24px; font-weight:bold;}
+    .logo span {color:#ffd700;}
+    .nav-links {
+      list-style:none;
+      display:flex;
+      gap:30px;
+    }
+    .nav-links li a {
+      color:#ccc;
+      text-decoration:none;
+      font-weight:500;
+      transition:color .3s;
+    }
+    .nav-links li a:hover {color:#ffd700;}
+
+    /* Hero Section (Home) */
+    .hero {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:100px 10%;
+      flex-wrap:wrap;
+      background-color:#0d1321;
+    }
+    .hero-text {max-width:50%;}
+    .hero-text .welcome {color:#ffd700; margin-bottom:15px; font-weight:bold;}
+    .hero-text h1 {font-size:48px; font-weight:700; margin-bottom:20px;}
+    .hero-text .desc {color:#aaa; line-height:1.6; margin-bottom:30px; font-size:16px;}
+    .btn {
+      display:inline-block;
+      background-color:#ffd700;
+      color:#000;
+      padding:12px 24px;
+      font-size:16px;
+      text-decoration:none;
+      border-radius:4px;
+      font-weight:bold;
+      transition:background-color .3s, transform .3s;
+    }
+    .btn:hover {background-color:#e6c200; transform:translateY(-2px);}
+    .hero-image {max-width:40%;}
+    .hero-image img {width:100%; height:auto; border-radius:12px; display:block;}
+
+    /* About Section */
+    #about {
+      padding:100px 10%;
+      background-color:#11192e;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      flex-wrap:wrap;
+      gap:40px;
+    }
+    .about-img {
+      flex:1 1 300px;
+      max-width:400px;
+    }
+    .about-img img {
+      width:100%;
+      border-radius:12px;
+      display:block;
+    }
+    .about-text {
+      flex:1 1 300px;
+    }
+    .about-text h2 {
+      font-size:32px;
+      margin-bottom:20px;
+    }
+    .about-text p, .about-text ul {
+      color:#aaa;
+      line-height:1.6;
+      font-size:15px;
+      margin-bottom:15px;
+    }
+    .about-text ul {
+      list-style:disc inside;
+    }
+
+    /* Education */
+    #education {
+      padding:100px 10%;
+      background-color:#0d1321;
+      text-align:center;
+    }
+    #education h2 {
+      font-size:32px;
+      margin-bottom:40px;
+    }
+    .education-list {
+      max-width:700px;
+      margin:0 auto;
+      text-align:left;
+    }
+    .education-item {
+      background-color:#11192e;
+      padding:20px;
+      margin-bottom:20px;
+      border-radius:12px;
+    }
+    .education-item h3 {
+      color:#ffd700;
+      margin-bottom:5px;
+    }
+    .education-item p {
+      color:#aaa;
+      font-size:14px;
+    }
+
+    /* Certificates */
+    #certificates {
+      padding:100px 10%;
+      background-color:#11192e;
+      text-align:center;
+    }
+    #certificates h2 {
+      font-size:32px;
+      margin-bottom:40px;
+    }
+    .cert-grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:20px;
+    }
+    .cert-item {
+      background-color:#0b0f19;
+      border-radius:12px;
+      overflow:hidden;
+      position:relative;
+      cursor:pointer;
+      transition:transform .3s;
+    }
+    .cert-item img {
+      width:100%;
+      height:150px;
+      object-fit:cover;
+      display:block;
+      transition:transform .3s, opacity .3s;
+    }
+    .cert-item:hover img {
+      transform:scale(1.1);
+      opacity:0.8;
+    }
+    .cert-caption {
+      position:absolute;
+      bottom:0;
+      left:0;
+      right:0;
+      background:rgba(0,0,0,0.6);
+      color:#ffd700;
+      padding:10px;
+      font-size:14px;
+      text-align:center;
+    }
+
+    /* Contact */
+    #contact {
+      padding:100px 10%;
+      background-color:#0d1321;
+      text-align:center;
+    }
+    #contact h2 {
+      font-size:32px;
+      margin-bottom:30px;
+    }
+    form {
+      max-width:500px;
+      margin:0 auto;
+      text-align:left;
+    }
+    form input, form textarea {
+      width:100%;
+      padding:10px;
+      margin:10px 0;
+      font-size:16px;
+      border:1px solid #ccc;
+      border-radius:4px;
+    }
+    form button {
+      padding:10px 20px;
+      font-size:16px;
+      border:none;
+      background-color:#ffd700;
+      color:#000;
+      cursor:pointer;
+      font-weight:bold;
+      border-radius:4px;
+      transition:background-color .3s;
+    }
+    form button:hover {
+      background-color:#e6c200;
+    }
+
+    footer {
+      background-color:#0b0f19;
+      color:#aaa;
+      text-align:center;
+      padding:20px;
+    }
+
+    @media (max-width:768px){
+      .hero{flex-direction:column-reverse;text-align:center;}
+      .hero-text,.hero-image{max-width:100%;}
+      .hero-text h1{font-size:36px;}
+      #about{flex-direction:column;}
+      .about-text{text-align:left;}
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+  <nav class="navbar">
+    <div class="logo">Shivam<span>Patole </span></div>
+    <ul class="nav-links">
+      <li><a href="file:///C:/Users/shivam%20patole/OneDrive/Desktop/protfolio/index.html#home">Home</a></li>
+      <li><a href="file:///C:/Users/shivam%20patole/OneDrive/Desktop/protfolio/index.html#about">About</a></li>
+      <li><a href="file:///C:/Users/shivam%20patole/OneDrive/Desktop/protfolio/index.html#education">Education</a></li>
+      <li><a href="file:///C:/Users/shivam%20patole/OneDrive/Desktop/protfolio/index.html#certificates">Certificates</a></li>
+      <li><a href="file:///C:/Users/shivam%20patole/OneDrive/Desktop/protfolio/index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Home Section -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <p class="welcome">Hello, Welcome</p>
+    <h1>I’m Shivam Patole</h1>
+    <p class="desc">
+      A dedicated developer passionate about building clean and efficient solutions.
+      I love creating web experiences and solving challenging problems.
+    </p>
+    <a href=""" class="btn">Contact Me</a>
+  </div>
+  <div class="hero-image">
+    <img src="C:\Users\shivam patole\OneDrive\Gambar\photo.jpg" alt="Profile Photo">
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+  <div class="about-img">
+    <img src="C:\Users\shivam patole\OneDrive\Gambar\photo.jpg" alt="Shivam Patole">
+  </div>
+  <div class="about-text">
+    <h2>About Me</h2>
+    <p>
+      I’m Shivam Patole, currently pursuing my B.Tech in Computer Science and Engineering.
+      I have a strong interest in web development, problem solving, and continuously learning new technologies.
+    </p>
+    <ul>
+      <li>Dedicated to solving complex problems with creative solutions.</li>
+      <li>Proficient in HTML, CSS, JavaScript, and exploring backend technologies.</li>
+      <li>Enjoy working in a team and sharing knowledge with peers.</li>
+      <li>Passionate about building efficient, user-friendly applications.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Education Section -->
+<section id="education">
+  <h2>Education</h2>
+  <div class="education-list">
+    <div class="education-item">
+      <h3>B.Tech in Computer Science and Engineering</h3>
+      <p>[Your College Name], 2022 – Present | Current CGPA: 8.2</p>
+    </div>
+    <div class="education-item">
+      <h3>Diploma in PCP (Plastic &amp; Polymer Engineering)</h3>
+      <p>[Your Polytechnic Name], 2019 – 2022 | Percentage: 78%</p>
+    </div>
+    <div class="education-item">
+      <h3>High School (10th Grade)</h3>
+      <p>[Your School Name], 2018 – 2019 | Marks: 85%</p>
+    </div>
+  </div>
+</section>
+
+<!-- Certificates Section with 5 photos -->
+<section id="certificates">
+  <h2>Certificates</h2>
+  <div class="cert-grid">
+    <div class="cert-item">
+      <img src="./Shivam Patole - Portfolio_files/S1.png" alt="Certificate 1">
+      <div class="cert-caption"></div>
+    </div>
+    <div class="cert-item">
+      <img src="./Shivam Patole - Portfolio_files/s2.png" alt="Certificate 2">
+      <div class="cert-caption"></div>
+    </div>
+    <div class="cert-item">
+      <img src="./Shivam Patole - Portfolio_files/s3.png" alt="Certificate 3">
+      <div class="cert-caption"></div>
+    </div>
+    <div class="cert-item">
+      <img src="./Shivam Patole - Portfolio_files/s4.png" alt="Certificate 4">
+      <div class="cert-caption"></div>
+    </div>
+    <div class="cert-item">
+      <img src="./Shivam Patole - Portfolio_files/s5.png" alt="Certificate 5">
+      <div class="cert-caption"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+  <h2>Contact</h2>
+  <form>
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name" required="">
+
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required="">
+
+    <label for="message">Feedback</label>
+    <textarea id="message" name="message" rows="5" required=""></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 Shivam Patole. All rights reserved.
+</footer>
+</body></html>
